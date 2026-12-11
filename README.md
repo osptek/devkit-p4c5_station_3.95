@@ -37,6 +37,8 @@ OSPTEK 桌面开发套件 · ESP32-P4C5 主控 · 3.95 英寸屏 · 摄像头 ·
 
 > [!NOTE]
 > 本文档目前只介绍硬件，固件与软件功能说明后续补充。
+>
+> 代码包可前往 [https://www.yy.fyi/](https://www.yy.fyi/) 下载。
 
 ## 硬件概览
 
@@ -57,6 +59,7 @@ OSPTEK 桌面开发套件 · ESP32-P4C5 主控 · 3.95 英寸屏 · 摄像头 ·
 ## 相关资料
 
 - [ESP32-P4C5-Module 开发板（主控板资料、原理图、固件）](https://github.com/osptek/devboard-esp32p4c5_module)
+- [代码包下载：https://www.yy.fyi/](https://www.yy.fyi/)
 
 ## 许可证
 

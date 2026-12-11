@@ -37,6 +37,8 @@ It is built on the [ESP32-P4C5-Module dev board](https://github.com/osptek/devbo
 
 > [!NOTE]
 > This document covers the hardware only for now. Firmware and software details will be added later.
+>
+> The code package can be downloaded from [https://www.yy.fyi/](https://www.yy.fyi/).
 
 ## Hardware at a glance
 
@@ -57,6 +59,7 @@ Keypad board project (6 keys + joystick, EasyEDA Pro, 2026-11-23): [hardware/Nes
 ## Related resources
 
 - [ESP32-P4C5-Module dev board (carrier docs, schematic, firmware)](https://github.com/osptek/devboard-esp32p4c5_module)
+- [Code package download: https://www.yy.fyi/](https://www.yy.fyi/)
 
 ## License
 
